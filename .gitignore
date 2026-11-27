@@ -1,0 +1,7 @@
+data/
+.venv/
+__pycache__/
+
+# Raw workbook downloaded separately from UCI
+/UCI-Online-Retail.xlsx
+/Online Retail.xlsx

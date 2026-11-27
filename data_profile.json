@@ -1,0 +1,32 @@
+{
+  "invoice_lines": 541909,
+  "columns": [
+    "InvoiceNo",
+    "StockCode",
+    "Description",
+    "Quantity",
+    "InvoiceDate",
+    "UnitPrice",
+    "CustomerID",
+    "Country"
+  ],
+  "first_invoice_at": "2010-12-01T08:26:00",
+  "last_invoice_at": "2011-12-09T12:50:00",
+  "distinct_invoices": 25900,
+  "distinct_known_customers": 4372,
+  "missing_by_column": {
+    "InvoiceNo": 0,
+    "StockCode": 0,
+    "Description": 1454,
+    "Quantity": 0,
+    "InvoiceDate": 0,
+    "UnitPrice": 0,
+    "CustomerID": 135080,
+    "Country": 0
+  },
+  "cancellation_lines": 9288,
+  "cancellation_invoices": 3836,
+  "negative_quantity_lines": 10624,
+  "nonpositive_unit_price_lines": 2517,
+  "exact_duplicate_lines_after_first": 5268
+}
